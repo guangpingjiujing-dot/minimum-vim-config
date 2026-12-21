@@ -33,11 +33,17 @@ vim.opt.completeopt = {"menuone", "noselect", "fuzzy", "popup"}
 
 vim.lsp.enable("lua_ls")
 vim.lsp.enable("pyright")
+vim.lsp.enable("tsc")
 
 vim.keymap.set('n', '<leader>cd', vim.diagnostic.open_float)
 
 -- gitsigns
 require('gitsigns').setup {
     numhl      = true,
-    linehl     = true,
 }
+
+-- keymaps
+vim.keymap.set('n', '<C-h>', '<C-w>h')
+vim.keymap.set('n', '<C-j>', '<C-w>j')
+vim.keymap.set('n', '<C-k>', '<C-w>k')
+vim.keymap.set('n', '<C-l>', '<C-w>l')
