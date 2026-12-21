@@ -42,6 +42,16 @@ require('gitsigns').setup {
     numhl      = true,
 }
 
+-- neotree
+vim.keymap.set("n", "<leader>e", "<Cmd>Neotree<CR>")
+require("neo-tree").setup({
+  filesystem = {
+    filtered_items = {
+      visible = true
+    },
+  },
+})
+
 -- keymaps
 vim.keymap.set('n', '<C-h>', '<C-w>h')
 vim.keymap.set('n', '<C-j>', '<C-w>j')
