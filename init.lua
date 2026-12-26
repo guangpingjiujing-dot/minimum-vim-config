@@ -36,6 +36,7 @@ vim.g.mapleader = " "
 
 -- system
 vim.opt.autoread = true
+vim.g.clipboard = "osc52"
 vim.opt.clipboard = "unnamedplus"
 
 -- lsp and conpletion
