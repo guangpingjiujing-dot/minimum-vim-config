@@ -1,5 +1,10 @@
+require('vim._core.ui2').enable({
+  enable = true
+})
+
 vim.pack.add({
     { src = "https://github.com/neovim/nvim-lspconfig" },
+    { src = "https://github.com/pocco81/auto-save.nvim" },
     { src = "https://github.com/folke/lazydev.nvim" },
     { src = "https://github.com/vague-theme/vague.nvim" },
     { src = "https://github.com/lewis6991/gitsigns.nvim" },
@@ -18,6 +23,9 @@ vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.cursorline = true
 vim.opt.winborder = "rounded"
+vim.opt.shiftwidth = 2
+vim.opt.tabstop = 2
+vim.opt.wrap = false
 
 vim.cmd("colorscheme vague")
 vim.opt.signcolumn = "yes:2"
