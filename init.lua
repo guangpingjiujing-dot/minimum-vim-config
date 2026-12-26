@@ -26,12 +26,17 @@ vim.opt.winborder = "rounded"
 vim.opt.shiftwidth = 2
 vim.opt.tabstop = 2
 vim.opt.wrap = false
+vim.opt.guicursor = "n-v-i-t:block"
 
 vim.cmd("colorscheme vague")
 vim.opt.signcolumn = "yes:2"
 
 -- leader
 vim.g.mapleader = " "
+
+-- system
+vim.opt.autoread = true
+vim.opt.clipboard = "unnamedplus"
 
 -- lsp and conpletion
 require("lazydev").setup({enabled = true})
@@ -61,7 +66,10 @@ require("neo-tree").setup({
 })
 
 -- keymaps
-vim.keymap.set('n', '<C-h>', '<C-w>h')
-vim.keymap.set('n', '<C-j>', '<C-w>j')
-vim.keymap.set('n', '<C-k>', '<C-w>k')
-vim.keymap.set('n', '<C-l>', '<C-w>l')
+vim.keymap.set("t", "<Esc>", "<C-\\><C-n>")
+vim.keymap.set("t", "<C-[>", "<C-\\><C-n>")
+
+vim.keymap.set({'n'}, '<C-h>', '<C-w>h')
+vim.keymap.set({'n'}, '<C-j>', '<C-w>j')
+vim.keymap.set({'n'}, '<C-k>', '<C-w>k')
+vim.keymap.set({'n'}, '<C-l>', '<C-w>l')
